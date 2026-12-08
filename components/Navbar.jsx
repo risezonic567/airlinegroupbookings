@@ -11,6 +11,7 @@ import contactDetails from '../data/contact'
 import { withAirlinesName } from '../data/slugRedirects'
 import SupportLanguagesDropdown from './layout/SupportLanguagesDropdown'
 import LocalePreferencesMenu from './layout/LocalePreferencesMenu'
+import destinations from '../data/destinations'
 
 const MEGA_PREVIEW = 10
 
@@ -37,12 +38,24 @@ const menus = [
             { label: 'View all business class airlines', href: '/business-class', isViewAll: true },
         ],
     },
+
+    {
+        title: 'Destinations',
+        href: '/destinations',
+        links: [
+            ...destinations.slice(0, MEGA_PREVIEW).map(({ name, slug }) => ({
+                label: name,
+                href: `/destinations/${slug}`,
+            })),
+            { label: 'View all destinations', href: '/destinations', isViewAll: true },
+        ],
+    },
 ]
 
 const pages = [
     { label: 'About Us', href: '/about' },
     { label: 'Deals', href: '/deals' },
-    { label: 'Blog', href: '/blog' },
+    // { label: 'Blog', href: '/blog' },
     { label: 'Private Jet Charter', href: '/private-jet-charter' },
     { label: 'Contact Us', href: '/contact' },
 ]
@@ -158,6 +171,7 @@ export default function Navbar() {
                                     {label}
                                 </Link>
                             ))}
+
                         </div>
                     ))}
                     <div className="border-t border-slate-100 pt-2">
