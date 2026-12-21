@@ -311,7 +311,7 @@ const blogs = [
                         },
                     ],
                 },
-            ],  
+            ],
         },
         content: `
 <p>Booking flights for yourself is easy. Booking for a whole group is a different story. Maybe it’s a school trip, a family reunion, a wedding party or a team heading to a conference. Suddenly there are 20 names, different payment promises and one person (probably you) holding everything together.</p>
@@ -578,6 +578,7 @@ const blogs = [
 <p>Both work. An agent can save time and handle the back-and-forth, while booking directly gives you a straight line to the airline.</p>
 `,
     },
+
     {
         id: 4,
         slug: 'are-group-flight-tickets-cheaper-than-individual-tickets',
@@ -697,6 +698,172 @@ const blogs = [
 <h2>Conclusion: And the Answer Is... Are Group Flights More Economical?</h2>
 <p>Yes, probably, but only when considering price protection, flexibility and bargaining power. The lowest fare doesn't necessarily mean the whole trip will be cheap. An inexpensive fare may actually cost you more than planned.</p>
 <p>Gather a quote for the entire group and compare it with individual public fares to identify the most cost-effective option.</p>
+`,
+    },
+
+    {
+        id: 6,
+        slug: 'british-airways-group-travel-booking-guide',
+        metatitle: 'British Airways Group Booking: Minimum Size & Deposits',
+        metadescription:
+            "Planning a British Airways group booking? Learn the minimum passengers, group fare policy, deposit deadlines, discounts and how to request your quote.",
+        title: 'British Airways Group Travel: Your British Airways Group Booking Guide',
+        category: 'Group travel guide',
+        date: '2026-12-21',
+        publishedAt: 'December 21, 2026',
+        image: '/blog/Sunset Journey Through the Airport.png',
+        coverImage: '/blog/Sunset Journey Through the Airport.png',
+        excerpt:
+            "Planning a trip for a big group on British Airways? Maybe it's a school trip, a wedding party or a team heading to London. Either way, you probably have questions…",
+        schema: {
+
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "BlogPosting",
+                    "headline": "British Airways Group Booking: Minimum Passengers, Fares and Deposits",
+                    "description": "British Airways group booking guide: minimum passengers, fare policy, deposits, discounts and how to reach BA's group travel desk.",
+                    "mainEntityOfPage": "PASTE_POST_URL",
+                    "image": "PASTE_IMAGE_URL",
+                    "datePublished": "2026-12-21",
+                    "dateModified": "2026-12-21",
+                    "inLanguage": "en",
+                    "keywords": "british airways group booking, british airways group travel desk, british airways group booking minimum passengers, british airways group fare policy, british airways group flight discount",
+                    "author": {
+                        "@type": "Organization",
+                        "name": "Airline Group Bookings",
+                        "url": "https://airlinegroupbookings.com/"
+                    },
+                    "publisher": {
+                        "@type": "Organization",
+                        "name": "Airline Group Bookings",
+                        "url": "https://airlinegroupbookings.com/",
+                        "telephone": "+1-833-958-0151"
+                    }
+                },
+                {
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        {
+                            "@type": "Question",
+                            "name": "What is the minimum for a British Airways group booking?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "10 or more in economy, or 7 or more in premium economy or business."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Does British Airways offer a group discount?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Group rates, yes, but no fixed published discount."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Is a deposit required?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Yes, a small deposit per passenger. The amount and deadline are in your quote."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "How far ahead can I book?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Up to 330 days before departure."
+                            }
+                        }
+                    ]
+                }
+            ]
+
+        },
+        content: `
+<p>Planning a trip for a big group on British Airways? Maybe it's a school trip, a wedding party or a team heading to London. Either way, you probably have questions. How many people do you need? How does group pricing work? Who do you talk to?</p>
+<p>This guide covers a <a href="https://airlinegroupbookings.com/group-travel/british-airways/">British Airways group booking </a> in plain English, so you can plan without the guesswork. It comes from Airline Group Bookings, a team that helps groups plan and book flights.</p>
+<p>BA's group terms apply globally except in the United States, Bermuda and Canada, which have their own. Confirm the details in your own quote before you pay.</p>
+
+<h2>British Airways Group Booking Minimum Passengers</h2>
+<p>Planning around the British Airways group booking minimum passengers rule? It depends on your cabin:</p>
+<ul>
+<li>Economy: 10 or more people.</li>
+<li>Premium economy or business: 7 or more people.</li>
+</ul>
+<img src="/blog/Friends Sharing Smiles Aboard a Plane.png" alt="How many people count as a group on Wizz Air" />
+<p>Infants under 2 aren't counted. The lowest cabin you're traveling in sets the minimum, so 5 people in economy plus 5 in business would not count as a group. You can compare other airlines on our <a href="https://airlinegroupbookings.com/group-travel/"> group travel</a> page.</p>
+<p>If your group shrinks, the group rate is no longer valid and the published fare applies to the remaining passengers. Keep a small buffer, just in case.</p>
+
+<h2>How British Airways Group Fare Policy Works</h2>
+
+<p>Group fares aren't the same as single-ticket fares. Here's the British Airways group fare policy in short:</p>
+<ul>
+<li>Price depends on your trip. Route, dates and cabin all matter.</li>
+<li>Numbers matter. Fall below the minimum and the fare can change.</li>
+<li>Names are flexible early on. You can change names free of charge before tickets are issued.</li>
+<li>Rules vary by country, so check your own quote.</li>
+</ul>
+<p>Wondering whether a group fare beats separate tickets? Read our guide on whether <a href="https://airlinegroupbookings.com/blog/are-group-flight-tickets-cheaper-than-individual-tickets/"> group flights</a> are cheaper than individual tickets.</p>
+
+<h2>Deposit and Payment Deadlines</h2>
+<p>Groups reserve flights with a small deposit for each passenger. In the UK and Ireland, BA's pages mention a 20% non-refundable deposit within two weeks. As an example, for bookings made more than 12 weeks before departure, the deposit is due within two weeks and full payment 8 weeks before departure.</p>
+<p>The deadline matters: if the deposit isn't received on time, the group booking is cancelled automatically. Your quote has your exact dates, so put them in your calendar.</p>
+
+<h2>British Airways Group Flight Discount: What to Expect</h2>
+<p>Is there a British Airways group flight discount? BA doesn't publish one fixed percentage. Group discounts can vary and depend on the availability of the lowest fare level.</p>
+<p>To improve your chances:</p>
+<ul>
+<li>Be flexible with dates. A day or two can change the fare.</li>
+<li>Book early. Group bookings can be made up to 330 days before departure.</li>
+<li>Compare group and individual prices side by side.</li>
+</ul>
+<p>You can also keep an eye on our latest <a href="https://airlinegroupbookings.com/deals/"> deals</a> page.</p>
+
+<h2>British Airways Group Travel Desk: Who to Contact</h2>
+<p>BA has a dedicated team for groups, which is the British Airways group travel desk. You can request a group quote through BA's website. Outside the UK and Ireland, you contact your local group booking team.</p>
+<img src="/blog/homepahe.png" alt="How many people count as a group on Wizz Air" />
+<p>Would you rather not handle it yourself? <a href="https://airlinegroupbookings.com/contact/"> Contact </a> our team with your route, dates and headcount and we'll take it from there. At Airline Group Bookings, we handle the back-and-forth with the airline so you don't have to.</p>
+
+<h2>Who Manages the Group?</h2>
+<p>Choose one organized person to lead. They handle the quote, the deposit, the names and any changes, so everyone else only has to answer one question: "Are you in?"</p>
+
+<h2>What If Plans Change?</h2>
+<p>Before you sign, ask: Can we reduce the group size, and what happens to the rate? Can we change a passenger's name, and is there a deadline or fee? What happens to the deposit if numbers or dates change? Get the answers in writing.</p>
+
+<h2>Quick Steps</h2>
+<ol>
+<li>Gather your details. Route, dates, cabin and headcount.</li>
+<li>Choose your group lead.</li>
+<li>Request your quote. Use BA's group request, a travel agent, or us.</li>
+<li>Review your quote. Check the fare, deposit and deadlines.</li>
+<li>Pay the deposit on time.</li>
+<li>Send passenger names, matched exactly to passports.</li>
+</ol>
+
+<h2>Quick Tips</h2>
+<ul>
+<li>Stay a few seats above the minimum.</li>
+<li>Put your deposit date in your calendar.</li>
+<li>Ask about all costs upfront.</li>
+<li>Collect names early.</li>
+<li>Check passports early.</li>
+</ul>
+
+<h2>Quick FAQs</h2>
+<h3>What is the minimum for a British Airways group booking?</h3>
+<p>10 or more in economy, or 7 or more in premium economy or business.</p>
+<h3>Does British Airways offer a group discount?</h3>
+<p>Group rates, yes, but no fixed published discount.</p>
+<h3>Is a deposit required?</h3>
+<p>Yes, a small deposit per passenger. The amount and deadline are in your quote.</p>
+<h3>How far ahead can I book?</h3>
+<p>Up to 330 days before departure.</p>
+
+<h2>The Bottom Line</h2>
+<p>A British Airways group booking starts at 10 passengers, uses a tailor-made group fare that depends on your trip, and gives you flexibility on payment and planning. Get your numbers right, pick one point person, and read your quote carefully.</p>
+<p>Ready to plan your British Airways group trip? Call us anytime at <a href="tel:+18339580151">+1-833-958-0151</a>. Our group booking support team is here 24/7 with you. <a href="https://airlinegroupbookings.com/"> Airline Group Bookings</a> is ready whenever you need.</p>
 `,
     },
 ]
