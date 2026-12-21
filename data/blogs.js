@@ -702,7 +702,7 @@ const blogs = [
     },
 
     {
-        id: 6,
+        id: 5,
         slug: 'british-airways-group-travel-booking-guide',
         metatitle: 'British Airways Group Booking: Minimum Size & Deposits',
         metadescription:
@@ -783,14 +783,14 @@ const blogs = [
         },
         content: `
 <p>Planning a trip for a big group on British Airways? Maybe it's a school trip, a wedding party or a team heading to London. Either way, you probably have questions. How many people do you need? How does group pricing work? Who do you talk to?</p>
-<p>This guide covers a <a href="https://airlinegroupbookings.com/group-travel/british-airways/">British Airways group booking </a> in plain English, so you can plan without the guesswork. It comes from Airline Group Bookings, a team that helps groups plan and book flights.</p>
+<p>This guide covers a <a href="https://airlinegroupbookings.com/group-travel/british-airways-airlines/">British Airways group booking </a> in plain English, so you can plan without the guesswork. It comes from Airline Group Bookings, a team that helps groups plan and book flights.</p>
 <p>BA's group terms apply globally except in the United States, Bermuda and Canada, which have their own. Confirm the details in your own quote before you pay.</p>
 
 <h2>British Airways Group Booking Minimum Passengers</h2>
 <p>Planning around the British Airways group booking minimum passengers rule? It depends on your cabin:</p>
 <ul>
 <li>Economy: 10 or more people.</li>
-<li>Premium economy or business: 7 or more people.</li>
+<li>Premium economy or business: 7 or more people.</li> 
 </ul>
 <img src="/blog/Friends Sharing Smiles Aboard a Plane.png" alt="How many people count as a group on Wizz Air" />
 <p>Infants under 2 aren't counted. The lowest cabin you're traveling in sets the minimum, so 5 people in economy plus 5 in business would not count as a group. You can compare other airlines on our <a href="https://airlinegroupbookings.com/group-travel/"> group travel</a> page.</p>
@@ -864,6 +864,7 @@ const blogs = [
 <h2>The Bottom Line</h2>
 <p>A British Airways group booking starts at 10 passengers, uses a tailor-made group fare that depends on your trip, and gives you flexibility on payment and planning. Get your numbers right, pick one point person, and read your quote carefully.</p>
 <p>Ready to plan your British Airways group trip? Call us anytime at <a href="tel:+18339580151">+1-833-958-0151</a>. Our group booking support team is here 24/7 with you. <a href="https://airlinegroupbookings.com/"> Airline Group Bookings</a> is ready whenever you need.</p>
+
 `,
     },
 ]
