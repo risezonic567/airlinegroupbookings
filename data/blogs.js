@@ -867,6 +867,176 @@ const blogs = [
 
 `,
     },
+
+    {
+        id: 6,
+        slug: 'southwest-airlines-group-travel-your-group-booking-guide',
+        metatitle: 'Southwest Airlines Group Travel: Rules, Quotes & Perks',
+        metadescription:
+            'Planning Southwest Airlines group travel? Learn the 10-passenger minimum, group reservation policy, discounts, perks and how to request a group quote.',
+        title: 'Southwest Airlines Group Travel: Your Group Booking Guide',
+        category: 'Group travel guide',
+        date: '2026-12-23',
+        publishedAt: 'December 23, 2026',
+        image: '/blog4/Golden Hour Airport Journey.png',
+        coverImage: '/blog4/Golden Hour Airport Journey.png',
+        excerpt:
+            'Planning a trip for a big group on Southwest? Maybe it\'s a team heading to a tournament, a church group or a family reunion. Either way, you probably have questions. How…',
+        schema: {
+
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "BlogPosting",
+                    "headline": "Southwest Airlines Group Travel: Your Group Booking Guide",
+                    "description": "Planning Southwest Airlines group travel? Learn the 10-passenger minimum, group reservation policy, discounts, perks and how to request a group quote.",
+                    "mainEntityOfPage": "PASTE_POST_URL",
+                    "image": "PASTE_IMAGE_URL",
+                    "datePublished": "2026-12-23",
+                    "dateModified": "2026-12-23",
+                    "inLanguage": "en",
+                    "keywords": "southwest airlines group travel, southwest group booking number, southwest group reservation policy, southwest group flight quote, southwest group travel discount",
+                    "author": {
+                        "@type": "Organization",
+                        "name": "Airline Group Bookings",
+                        "url": "https://airlinegroupbookings.com/"
+                    },
+                    "publisher": {
+                        "@type": "Organization",
+                        "name": "Airline Group Bookings",
+                        "url": "https://airlinegroupbookings.com/",
+                        "telephone": "+1-833-958-0151"
+                    }
+                },
+                {
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        {
+                            "@type": "Question",
+                            "name": "What is the minimum for Southwest group travel?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Group travel applies to parties of 10 or more passengers."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Does Southwest offer a group discount?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Yes, special discounts off published fares, with no blackout dates. The exact amount depends on your trip."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Do I pay upfront?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "No upfront payment is required to create a group reservation."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Can I change names after booking?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Yes, unlimited name change requests up to 74 hours before the date of travel."
+                            }
+                        }
+                    ]
+                }
+            ]
+
+        },
+        content: `
+<p>Planning a trip for a big group on Southwest? Maybe it's a team heading to a tournament, a church group or a family reunion. Either way, you probably have questions. How many people do you need? Is there a discount? Who do you call?</p>
+<p>This guide covers <a href="https://airlinegroupbookings.com/group-travel/southwest-airlines/">Southwest Airlines group travel</a> in plain English, so you can plan without the guesswork. It comes from Airline Group Bookings, a team that helps groups plan and book flights.</p>
+<p>Southwest can change its group terms and contact details at any time. Confirm everything in your own group agreement before you pay.</p>
+
+<h3>Who Qualifies for Southwest Airlines Group Travel?</h3>
+<p>Group travel applies to parties of 10 or more passengers. Smaller groups usually book regular fares instead, so keep a small buffer above 10 if you want to qualify, just in case someone drops out.</p>
+
+<h3>Southwest Group Reservation Policy: The Basics</h3>
+<p>Group reservations come with their own rules. Here's the Southwest group reservation policy in short:</p>
+<ul>
+<li><strong>Flexible payment.</strong> No upfront payment is required to create a group reservation.</li>
+<li><strong>No extra fees.</strong> Southwest lists no booking, ticketing or change fees.</li>
+<li><strong>Names are flexible.</strong> Group reservations include unlimited name change requests up to 74 hours before the date of travel.</li>
+<li><strong>Names have a deadline.</strong> Seat reservations without legal names and dates of birth at least five business days before departure will be cancelled.</li>
+</ul>
+<img src="/blog4/Friends Chatting in a Bright Airplane Cabin (1).png" alt="Southwest Airlines Group Travel: Your Group Booking Guide" />
+<ul>
+<li>Wondering whether a group fare beats separate tickets? Read our guide on whether <a href="https://airlinegroupbookings.com/blog/are-group-flight-tickets-cheaper-than-individual-tickets/">group flights</a> are cheaper than individual tickets.</li>
+</ul>
+
+<h3>Southwest Group Travel Discount: What to Expect</h3>
+<p>Is there a Southwest group travel discount? Groups get access to special discounts off published fares, with no Saturday night stay, no minimum stay and no blackout dates. Southwest doesn't publish one fixed percentage, so your savings depend on your route and dates.</p>
+<p>There's also a nice perk: you can earn one round trip ticket for every 30th passenger on your itinerary.</p>
+<p>To improve your chances:</p>
+<ul>
+<li><strong>Be flexible with dates.</strong> A day or two can change the fare.</li>
+<li><strong>Book early.</strong> You'll have more choice.</li>
+<li><strong>Compare</strong> group and individual prices side by side.</li>
+<li>You can also keep an eye on our latest <a href="https://airlinegroupbookings.com/deals/">deals</a> page.</li>
+</ul>
+
+<h3>Southwest Group Flight Quote: How to Request One</h3>
+<ul>
+<li>Your first step is a quote. Southwest has a page where you can request a group travel quote. Business customers can use Southwest Business Assist instead.</li>
+<li>Have these ready: your route, your dates and your headcount. An honest estimate is fine to start. You can also compare other airlines on our <a href="https://airlinegroupbookings.com/group-travel/">group travel</a> page.</li>
+</ul>
+
+<h3>Southwest Group Booking Number: Who to Call</h3>
+<p>Southwest has a dedicated team for groups, which is the Southwest Airlines group travel desk. You can request a group quote through our website. Outside the UK and Ireland, you contact your local group booking team.</p>
+<img src="/blog4/Cheerful Airline Service Agent at Airport Desk.png" alt="Southwest Airlines Group Travel: Your Group Booking Guide" />
+<p>Would you rather not handle it yourself? <a href="https://airlinegroupbookings.com/contact/">Contact</a> our team with your route, dates and headcount and we'll take it from there. At Airline Group Bookings, we handle the back-and-forth with the airline so you don't have to.</p>
+
+<h3>Who Manages the Group?</h3>
+<p>Choose one organized person to lead. They handle the quote, the names and any changes, so everyone else only has to answer one question: &quot;Are you in?&quot;</p>
+
+<h3>What If Plans Change?</h3>
+<p>Before you sign, ask: Can we reduce the group size, and what happens to the fare? When is final payment due? What happens if someone can't travel? Get the answers in writing.</p>
+
+<h3>Quick Steps</h3>
+<ol>
+<li>Gather your details. Route, dates and headcount.</li>
+<li>Choose your group lead.</li>
+<li>Request your quote. Use Southwest's group request, a travel agent, or us.</li>
+<li>Review your agreement. Check the fare and deadlines.</li>
+<li>Send passenger names, matched exactly to IDs.</li>
+<li>Make your final payment on time.</li>
+</ol>
+
+<h3>Quick Tips</h3>
+<ul>
+<li>Stay a few seats above 10.</li>
+<li>Put your name and payment dates in your calendar.</li>
+<li>Ask about all costs upfront.</li>
+<li>Collect legal names and birthdates early.</li>
+<li>Check IDs early.</li>
+</ul>
+
+<h3>Quick FAQs</h3>
+
+<h2>What is the minimum for Southwest group travel?</h2>
+<p>Group travel applies to parties of 10 or more passengers.</p>
+
+<h2>Does Southwest offer a group discount?</h2>
+<p>Yes, special discounts off published fares, with no blackout dates. The exact amount depends on your trip.</p>
+
+<h2>Do I pay upfront?</h2>
+<p>No upfront payment is required to create a group reservation.</p>
+
+<h2>Can I change names after booking?</h2>
+<p>Yes, unlimited name change requests up to 74 hours before the date of travel.</p>
+
+<h3>The Bottom Line</h3>
+<p>Southwest Airlines group travel starts at 10 passengers, offers discounts off published fares, and doesn't need upfront payment to create your reservation. Get your numbers right, pick one point person, and read your agreement carefully.</p>
+<p>Ready to plan your Southwest group trip? Call us anytime at <a href="tel:+1-833-958-0151">+1-833-958-0151</a>. Our group booking support team is here 24/7 with you. <a href="https://airlinegroupbookings.com/">Airline Group Bookings</a> is ready whenever you need.</p>
+`,
+    },
+
+
 ]
 
 export default blogs
