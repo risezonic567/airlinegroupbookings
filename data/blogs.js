@@ -1148,7 +1148,7 @@ const blogs = [
 <ul>
 <li><strong>Be flexible with dates.</strong> A day or two can change the fare.</li>
 <li><strong>Book early.</strong> You'll have more choice.</li>
-<li><strong>Compare</strong> group and individual prices side by side.</li>
+<li><strong>Compare</strong> group and indvidual prices side by side.</li>
 <li>You can also keep an eye on our latest <a href="https://airlinegroupbookings.com/deals/">deals</a> page.</li>
 </ul>
 
