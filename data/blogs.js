@@ -1036,6 +1036,176 @@ const blogs = [
 `,
     },
 
+    {
+        id: 7,
+        slug: 'finnair-group-travel-your-finnair-group-booking-guide',
+        metatitle: 'Finnair Group Booking: Minimum Size, Fares & Deadlines',
+        metadescription:
+            'Planning a Finnair group booking? Learn the 10-passenger minimum, group fare policy, payment deadlines, discounts and how to book through a travel agency.',
+        title: 'Finnair Group Travel: Your Finnair Group Booking Guide',
+        category: 'Group travel guide',
+        date: '2026-12-26',
+        publishedAt: 'December 26, 2026',
+        image: '/blog4/Winter Travelers in a Historic City.png',
+        coverImage: '/blog4/Winter Travelers in a Historic City.png',
+        excerpt:
+            'Planning a trip for a big group on Finnair? Maybe it\'s a sports club, a company outing or a school trip heading to Helsinki and beyond. Either way, you probably have…',
+        schema: {
+
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "BlogPosting",
+                    "headline": "Finnair Group Travel: Your Finnair Group Booking Guide",
+                    "description": "Planning a Finnair group booking? Learn the 10-passenger minimum, group fare policy, payment deadlines, discounts and how to book through a travel agency.",
+                    "mainEntityOfPage": "PASTE_POST_URL",
+                    "image": "PASTE_IMAGE_URL",
+                    "datePublished": "2026-12-26",
+                    "dateModified": "2026-12-26",
+                    "inLanguage": "en",
+                    "keywords": "finnair group booking, finnair group travel desk, finnair group booking minimum passengers, finnair group fare policy, finnair group flight discount",
+                    "author": {
+                        "@type": "Organization",
+                        "name": "Airline Group Bookings",
+                        "url": "https://airlinegroupbookings.com/"
+                    },
+                    "publisher": {
+                        "@type": "Organization",
+                        "name": "Airline Group Bookings",
+                        "url": "https://airlinegroupbookings.com/",
+                        "telephone": "+1-833-958-0151"
+                    }
+                },
+                {
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        {
+                            "@type": "Question",
+                            "name": "What is the minimum for a Finnair group booking?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "At least 10 passengers on at least one common flight."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Does Finnair offer a group discount?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Finnair doesn't promise one. It says group tickets might cost more than individual tickets, but they offer more flexibility."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Can I book a group directly on Finnair's website?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "No, group bookings for Finnair flights go through a travel agency."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Can I change names after booking?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Yes, until the tickets are issued by the travel agent."
+                            }
+                        }
+                    ]
+                }
+            ]
+
+        },
+        content: `
+
+<p>Planning a trip for a big group on Finnair? Maybe it's a sports club, a company outing or a school trip heading to Helsinki and beyond. Either way, you probably have questions. How many people do you need? How does group pricing work? Who do you talk to?</p>
+<p>This guide covers a <a href="https://airlinegroupbookings.com/group-travel/finnair-airlines/">Finnair group booking</a> in plain English, so you can plan without the guesswork. It comes from Airline Group Bookings, a team that helps groups plan and book flights.</p>
+<p>Finnair can change its group terms at any time. Confirm the details in your own quote before you pay.</p>
+
+<h3>Finnair Group Booking Minimum Passengers</h3>
+<p>Planning around the Finnair group booking minimum passengers rule? Group bookings can be made for groups of at least 10 people. Those 10 passengers need to be on at least one common flight.</p>
+
+<img src="/blog4/Friends Gathering in a Sunlit Airport Terminal.png" alt="Friends Gathering in a Sunlit Airport Terminal" />
+
+<p>Smaller groups usually book regular fares instead, so keep a small buffer above 10 in case someone drops out. You can compare other airlines on our <a href="https://airlinegroupbookings.com/group-travel/">group travel</a> page.</p>
+
+<h3>How Finnair Group Fare Policy Works</h3>
+<p>Group fares aren't the same as single-ticket fares. Here's the Finnair group fare policy in short:</p>
+<ul>
+<li><strong>Same flight, same price.</strong> A group booking keeps the whole group on the same flight at the same price.</li>
+<li><strong>Flexible conditions.</strong> You will get the flexible travel conditions and payment schedules.</li>
+<li><strong>Names can change early.</strong> You can change the name list until the travel agent issues the tickets.</li>
+<li><strong>Extras go through your agent.</strong> Your travel agency can book seats close together, meals or onboard internet.</li>
+<li>Wondering whether a group fare beats separate tickets? Read our guide on whether <a href="https://airlinegroupbookings.com/blog/are-group-flight-tickets-cheaper-than-individual-tickets/">group flights</a> are cheaper than individual tickets.</li>
+</ul>
+
+<h3>Deposit and Payment Deadlines</h3>
+<p>Finnair group bookings follow a payment schedule that's agreed in your quote. The deposit amount and due dates depend on your trip, so we won't guess a number here. Missing a payment deadline can put your seats at risk, so put your dates in your calendar the moment you get your terms.</p>
+
+<h3>Finnair Group Flight Discount: What to Expect</h3>
+<p>Is there a Finnair group flight discount? Finnair is upfront about this: group tickets might cost more than individual tickets, but they guarantee more flexibility. So the real benefit of a group booking is flexibility, not a guaranteed lower price.</p>
+<p>To improve your chances:</p>
+<ul>
+<li><strong>Be flexible with dates.</strong> A day or two can change the fare.</li>
+<li><strong>Book early.</strong> You'll have more choice.</li>
+<li><strong>Compare</strong> group and individual prices side by side.</li>
+<li>You can also keep an eye on our latest <a href="https://airlinegroupbookings.com/deals/">deals</a> page.</li>
+</ul>
+
+<h3>Finnair Group Travel Desk: Who to Contact</h3>
+<p>Here's what surprises many organizers. Finnair group bookings are made through your travel agency. IATA-registered travel agents use Finnair's group travel platform to create quotes and bookings, make changes and issue tickets. In practice, your travel agent is the Finnair group travel desk.</p>
+
+<img src="/blog4/Sunset Travel Planning Together.png" alt="Sunset Travel Planning Together" />
+
+<p>Would you rather not hunt for the right agency? <a href="https://airlinegroupbookings.com/contact/">Contact</a> our team with your route, dates and headcount and we'll take it from there. At Airline Group Bookings, we handle the back-and-forth with the airline so you don't have to.</p>
+
+<h3>Who Manages the Group?</h3>
+<p>Choose one organized person to lead. They handle the quote, the deposit, the names and any changes, so everyone else only has to answer one question: &quot;Are you in?&quot;</p>
+
+<h3>What If Plans Change?</h3>
+<p>Before you sign, ask: Can we reduce the group size, and what happens to the fare? Can we change a passenger's name, and is there a deadline or fee? What happens to the deposit if numbers or dates change? Get the answers in writing.</p>
+
+<h3>Quick Steps</h3>
+<ol>
+<li>Gather your details. Route, dates, cabin and headcount.</li>
+<li>Choose your group lead.</li>
+<li>Request your quote. Go through a travel agency, or us.</li>
+<li>Review your quote. Check the fare, payments and deadlines.</li>
+<li>Pay on time.</li>
+<li>Send passenger names, matched exactly to passports.</li>
+</ol>
+
+<h3>Quick Tips</h3>
+<ul>
+<li>Stay a few seats above 10.</li>
+<li>Put your payment dates in your calendar.</li>
+<li>Ask about all costs upfront.</li>
+<li>Collect names early.</li>
+<li>Check passports early.</li>
+</ul>
+
+<h3>Quick FAQs</h3>
+
+<h2>What is the minimum for a Finnair group booking?</h2>
+<p>At least 10 passengers on at least one common flight.</p>
+
+<h2>Does Finnair offer a group discount?</h2>
+<p>Finnair doesn't promise one. It says group tickets might cost more than individual tickets, but they offer more flexibility.</p>
+
+<h2>Can I book a group directly on Finnair's website?</h2>
+<p>No, group bookings for Finnair flights go through a travel agency.</p>
+
+<h2>Can I change names after booking?</h2>
+<p>Yes, until the tickets are issued by the travel agent.</p>
+
+<h3>The Bottom Line</h3>
+<p>A Finnair group booking starts at 10 passengers, runs through a travel agency, and gives you flexibility on names and payments, though not always a lower price. Get your numbers right, pick one point person, and read your quote carefully.</p>
+<p>Ready to plan your Finnair group trip? Call us anytime at <a href="tel:+1-833-958-0151">+1-833-958-0151</a>. Our group booking support team is here 24/7 with you. <a href="https://airlinegroupbookings.com/">Airline Group Bookings</a> is ready whenever you need.</p>
+`,
+    },
+
+
+
 
 ]
 
